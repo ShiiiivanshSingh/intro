@@ -1224,9 +1224,16 @@ body.raging {
 }
 
 /* shelves — two col grid for music + films */
-.shelf-grid {
+/* .shelf-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: calc(var(--sp)*1.2);
+} */
+
+
+.shelf-grid {
+    display: grid;
+    grid-template-columns: 1fr;
     gap: calc(var(--sp)*1.2);
 }
 
